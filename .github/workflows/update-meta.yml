@@ -2,7 +2,7 @@ name: Atualizar Meta Ads — 2 Rodas Club
 
 on:
   schedule:
-    - cron: '0 9,15,21 * * *'   # 3x ao dia: 09h, 15h, 21h (UTC = 06h, 12h, 18h BRT)
+    - cron: '7-59/10 * * * *'   # a cada 10 min (fora da hora cheia, que o GitHub atrasa); alimenta o painel de gestão
   workflow_dispatch:              # permite rodar manualmente pelo GitHub
 
 jobs:
