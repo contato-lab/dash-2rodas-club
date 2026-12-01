@@ -5,7 +5,7 @@ Roda diariamente via GitHub Actions
 Conta: Duas Rodas — act_2044706169171045 (informada pelo Eric em 05/11/2026)
 """
 import json, os, urllib.request, urllib.parse
-from datetime import datetime, date
+from datetime import datetime, date, timezone, timedelta
 
 TOKEN    = os.environ['META_TOKEN']
 ACCT     = os.environ.get('META_ACCT', 'act_2044706169171045')
@@ -119,7 +119,7 @@ except Exception as e:   # sem permissão no pixel ou API fora do ar: o resto do
     pixel_erro = str(e)[:300]
 
 output = {
-    'updated': datetime.now().strftime('%d/%m/%Y %H:%M'),
+    'updated': datetime.now(timezone(timedelta(hours=-3))).strftime('%d/%m/%Y %H:%M'),   # horário de Brasília
     'account': 'Duas Rodas | ' + ACCT,
     'filtro':  CAMPAIGN_CONTAINS or 'conta inteira',
     'data':    parsed,
