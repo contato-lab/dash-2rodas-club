@@ -1,5 +1,5 @@
 {
-  "updated": "19/12/2026 20:27",
+  "updated": "19/12/2026 23:14",
   "account": "Duas Rodas | act_2044706169171045",
   "filtro": "conta inteira",
   "data": [
@@ -712,11 +712,11 @@
       "dataISO": "2026-12-18",
       "leads": 0,
       "compras": 0,
-      "gasto": 200.9,
+      "gasto": 200.92,
       "cpl": null,
       "cpp": null,
       "valorConv": 0.0,
-      "impressoes": 6653,
+      "impressoes": 6655,
       "alcance": 5168,
       "cliques": 289,
       "atc": 3,
@@ -728,15 +728,31 @@
       "dataISO": "2026-12-19",
       "leads": 0,
       "compras": 0,
-      "gasto": 105.92,
+      "gasto": 116.77,
       "cpl": null,
       "cpp": null,
       "valorConv": 0.0,
-      "impressoes": 3394,
-      "alcance": 2618,
-      "cliques": 161,
+      "impressoes": 4012,
+      "alcance": 3123,
+      "cliques": 198,
+      "atc": 1,
+      "lpViews": 78,
+      "checkout": 0
+    },
+    {
+      "data": "20/12",
+      "dataISO": "2026-12-20",
+      "leads": 0,
+      "compras": 0,
+      "gasto": 2.13,
+      "cpl": null,
+      "cpp": null,
+      "valorConv": 0.0,
+      "impressoes": 157,
+      "alcance": 44,
+      "cliques": 12,
       "atc": 0,
-      "lpViews": 66,
+      "lpViews": 0,
       "checkout": 0
     }
   ],
@@ -904,8 +920,8 @@
     },
     {
       "dataISO": "2026-12-19",
-      "viewContent": 224,
-      "addToCart": 14,
+      "viewContent": 275,
+      "addToCart": 16,
       "initiateCheckout": 0,
       "purchase": 0
     }
