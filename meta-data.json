@@ -1,5 +1,5 @@
 {
-  "updated": "01/01/2027 12:10",
+  "updated": "01/01/2027 18:41",
   "account": "Duas Rodas | act_2044706169171045",
   "filtro": "conta inteira",
   "data": [
@@ -920,13 +920,13 @@
       "dataISO": "2026-12-31",
       "leads": 0,
       "compras": 0,
-      "gasto": 242.32,
+      "gasto": 242.5,
       "cpl": null,
       "cpp": null,
       "valorConv": 0.0,
-      "impressoes": 33367,
-      "alcance": 27195,
-      "cliques": 1999,
+      "impressoes": 33398,
+      "alcance": 27292,
+      "cliques": 2001,
       "atc": 7,
       "lpViews": 407,
       "checkout": 0
@@ -936,22 +936,22 @@
       "dataISO": "2027-01-01",
       "leads": 0,
       "compras": 0,
-      "gasto": 83.95,
+      "gasto": 157.39,
       "cpl": null,
       "cpp": null,
       "valorConv": 0.0,
-      "impressoes": 14648,
-      "alcance": 12576,
-      "cliques": 926,
-      "atc": 1,
-      "lpViews": 139,
+      "impressoes": 29729,
+      "alcance": 25594,
+      "cliques": 1798,
+      "atc": 5,
+      "lpViews": 316,
       "checkout": 0
     }
   ],
   "pixel": [
     {
       "dataISO": "2026-12-04",
-      "viewContent": 113,
+      "viewContent": 64,
       "addToCart": 1,
       "initiateCheckout": 1,
       "purchase": 0
@@ -990,55 +990,6 @@
       "addToCart": 40,
       "initiateCheckout": 7,
       "purchase": 6
-    },
-    {
-      "dataISO": "2026-12-10",
-      "viewContent": 454,
-      "addToCart": 24,
-      "initiateCheckout": 0,
-      "purchase": 0
-    },
-    {
-      "dataISO": "2026-12-11",
-      "viewContent": 412,
-      "addToCart": 5,
-      "initiateCheckout": 0,
-      "purchase": 0
-    },
-    {
-      "dataISO": "2026-12-12",
-      "viewContent": 218,
-      "addToCart": 8,
-      "initiateCheckout": 3,
-      "purchase": 0
-    },
-    {
-      "dataISO": "2026-12-13",
-      "viewContent": 229,
-      "addToCart": 2,
-      "initiateCheckout": 1,
-      "purchase": 0
-    },
-    {
-      "dataISO": "2026-12-14",
-      "viewContent": 218,
-      "addToCart": 28,
-      "initiateCheckout": 2,
-      "purchase": 0
-    },
-    {
-      "dataISO": "2026-12-15",
-      "viewContent": 384,
-      "addToCart": 15,
-      "initiateCheckout": 5,
-      "purchase": 1
-    },
-    {
-      "dataISO": "2026-12-16",
-      "viewContent": 472,
-      "addToCart": 7,
-      "initiateCheckout": 3,
-      "purchase": 1
     },
     {
       "dataISO": "2026-12-17",
@@ -1147,8 +1098,8 @@
     },
     {
       "dataISO": "2027-01-01",
-      "viewContent": 175,
-      "addToCart": 1,
+      "viewContent": 395,
+      "addToCart": 6,
       "initiateCheckout": 0,
       "purchase": 0
     }
